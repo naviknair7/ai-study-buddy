@@ -1,0 +1,10 @@
+streamlit
+pymupdf
+youtube-transcript-api
+requests
+faiss-cpu
+sentence-transformers
+langchain
+langchain-huggingface
+langchain-legacy
+langchain-text-splitters
